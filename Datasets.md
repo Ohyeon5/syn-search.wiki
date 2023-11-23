@@ -1,0 +1,17 @@
+# Data resources
+
+Our primary goal of this project is to enable the 'indexed' search of chemical reactions. This means that we want to be able to search for a reaction by its name, and retrieve the reaction conditions.
+LLama2 has increased it's searcherable tokens to 4096 tokens, which means our indexes cannot be too large. We will need to be selective about the data we use to build our indexes.
+
+## Dataset: Zenodo
+
+### [Disconnection Labelled Reaction Data](https://zenodo.org/records/7101695) 
+
+[ChemArxiv 2022](https://chemrxiv.org/engage/chemrxiv/article-details/6328d0b8ba8a6d04fc551df7) 
+
+### PubChem 
+Rest API: https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest#section=Input
+Python API wrapper: https://pypi.org/project/pymed/
+Full records: https://pubchem.ncbi.nlm.nih.gov/docs/pug-view#section=Record-Summaries
+
+Developers help: https://www.ncbi.nlm.nih.gov/pmc/tools/developers/
