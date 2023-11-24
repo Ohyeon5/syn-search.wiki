@@ -6,3 +6,4 @@ Here is an example:
 * Chemical formula: C8H9NO2
 * Chemical name: N-acetyl-para-aminophenol
 * Verbal representation: aromatic alcohol - aromatic amine - etc.
+![image](https://github.com/Ohyeon5/syn-search/assets/37698036/266fff46-585e-4e41-9e69-0a8d50699f31)
