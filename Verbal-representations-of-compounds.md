@@ -1,0 +1,8 @@
+# Verbal representations of compounds
+General text-trained LLMs are not chemistry experts. To let LLMs understand the chemical reaction information better, we need to use the language that general LLMs would understand. Small differences in the elements of chemical reactions impact the reaction significantly. Therefore, chemists describe the elements (functional groups) that might impact reactions in a descriptive chemistry language. Thus, here, we translate the chemical representation as 'verbal representation,' composed of descriptive names of chemical functional groups. 
+
+Here is an example: 
+* Brand name: Paracetamol
+* Chemical formula: C8H9NO2
+* Chemical name: N-acetyl-para-aminophenol
+* Verbal representation: aromatic alcohol - aromatic amine - etc.
