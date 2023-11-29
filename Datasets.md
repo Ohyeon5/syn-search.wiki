@@ -19,5 +19,7 @@ Developers help: https://www.ncbi.nlm.nih.gov/pmc/tools/developers/
 
 ### USPTO (1976-2016)
 https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873/1
+The dataset is primarily in XML format, for the sake of convenience, data is transformed to json format. 
+Download here: https://polybox.ethz.ch/index.php/s/Ouhbkdy4KNHuar5
 
 SMILES of reactions from patents (reactants, products, Patent ID)
