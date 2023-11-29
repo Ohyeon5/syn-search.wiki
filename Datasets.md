@@ -1,7 +1,6 @@
 # Data resources
 
 Our primary goal of this project is to enable the 'indexed' search of chemical reactions. This means that we want to be able to search for a reaction by its name, and retrieve the reaction conditions.
-LLama2 has increased it's searcherable tokens to 4096 tokens, which means our indexes cannot be too large. We will need to be selective about the data we use to build our indexes.
 
 ### USPTO (1976-2016): [original file download](https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873/1)
 The dataset is primarily in XML format, for the sake of convenience, data is transformed to json format. 
